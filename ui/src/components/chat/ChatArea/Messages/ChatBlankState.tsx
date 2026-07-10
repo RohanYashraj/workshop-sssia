@@ -55,7 +55,7 @@ const ChatBlankState = () => {
             priority
           />
           <span className="inline-flex items-center rounded-full bg-gradient-to-r from-brand-badgeFrom to-brand-badgeTo px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-primary-foreground shadow-sm">
-            KPI Commentary Tool
+            Conversational BI
           </span>
         </motion.div>
 
@@ -68,7 +68,7 @@ const ChatBlankState = () => {
           }}
           className="text-balance text-pretty font-display text-2xl font-semibold leading-snug tracking-tight text-foreground sm:text-3xl"
         >
-          Ask questions about your portfolio data
+          Talk to your business data
         </motion.h1>
 
         <motion.p
@@ -80,8 +80,9 @@ const ChatBlankState = () => {
           }}
           className="max-w-md text-sm leading-relaxed text-muted-foreground"
         >
-          Get grounded answers, charts, and commentary from your book of
-          business. Ask a question below, or open the portfolio overview.
+          Ask questions in plain English and get grounded answers, charts, and
+          insights straight from your data. Start a conversation below, or
+          explore the dashboard.
         </motion.p>
 
         <button

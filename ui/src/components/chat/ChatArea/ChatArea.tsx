@@ -20,7 +20,7 @@ const MobileTopBar = () => {
         <Menu className="size-5" aria-hidden="true" />
       </button>
       <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-        KPI Commentary Tool
+        Conversational BI
       </span>
     </div>
   )

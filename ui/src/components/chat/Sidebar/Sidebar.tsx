@@ -57,7 +57,7 @@ const SidebarHeader = () => (
         SSSIA
       </span>
       <span className="text-[0.6rem] font-medium uppercase tracking-wider text-muted-foreground">
-        KPI Commentary Tool
+        Conversational BI
       </span>
     </div>
   </div>
