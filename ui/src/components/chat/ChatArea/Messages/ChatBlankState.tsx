@@ -47,8 +47,8 @@ const ChatBlankState = () => {
           className="flex items-center gap-3"
         >
           <Image
-            src="/images/logo.png"
-            alt="Accenture"
+            src="/images/sssia-logo.svg"
+            alt="SSSIA"
             width={40}
             height={40}
             className="size-10 object-contain"

@@ -24,7 +24,7 @@ const dmMono = DM_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Accenture KPI Commentary Tool',
+  title: 'SSSIA KPI Commentary Tool',
   description:
     'Conversational analytics for portfolio and underwriting teams—grounded in data, powered by AI.'
 }

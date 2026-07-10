@@ -45,8 +45,8 @@ function clampSidebarWidth(
 const SidebarHeader = () => (
   <div className={`flex items-center gap-3 pr-9 ${sidebarTrack}`}>
     <Image
-      src="/images/logo.png"
-      alt="Accenture"
+      src="/images/sssia-logo.svg"
+      alt="SSSIA"
       width={36}
       height={36}
       className="size-9 shrink-0 object-contain"
@@ -54,7 +54,7 @@ const SidebarHeader = () => (
     />
     <div className="flex min-w-0 flex-col leading-tight">
       <span className="text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-foreground">
-        Accenture
+        SSSIA
       </span>
       <span className="text-[0.6rem] font-medium uppercase tracking-wider text-muted-foreground">
         KPI Commentary Tool

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="SSSIA logo">
+  <circle cx="50" cy="50" r="46.5" fill="#FDF4EC" stroke="#1F3B70" stroke-width="3" />
+  <circle cx="9" cy="50" r="3" fill="#EE5A0E" />
+  <circle cx="91" cy="50" r="3" fill="#EE5A0E" />
+  <g fill="#EE5A0E">
+    <!-- lotus crown -->
+    <path d="M50 11 C45.5 19 45.5 26 50 30 C54.5 26 54.5 19 50 11 Z" />
+    <path d="M36 17 C40.5 23.5 44.5 27.5 48.5 29.5 C46 23 42 18.5 36 17 Z" />
+    <path d="M64 17 C59.5 23.5 55.5 27.5 51.5 29.5 C54 23 58 18.5 64 17 Z" />
+    <!-- capital -->
+    <rect x="43" y="30" width="14" height="4.5" rx="1.5" />
+    <!-- shaft -->
+    <rect x="46" y="34.5" width="8" height="33" />
+    <!-- decorative bands -->
+    <rect x="42.5" y="42" width="15" height="3" rx="1.5" />
+    <rect x="42.5" y="58" width="15" height="3" rx="1.5" />
+    <!-- base -->
+    <path d="M41 67.5 L59 67.5 L63.5 78 L36.5 78 Z" />
+    <rect x="33" y="78" width="34" height="4.5" rx="2" fill="#1F3B70" />
+  </g>
+</svg>
