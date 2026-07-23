@@ -77,6 +77,7 @@ SESSION_DB_PATH = os.getenv("BI_SESSION_DB", str(BASE_DIR.parent / "bi_sessions.
 # extra origins when serving the UI from another host/port.
 _DEFAULT_CORS_ORIGINS = [
     "http://localhost:3000",
+    "http://localhost:7777",
     "https://agno.com",
     "https://www.agno.com",
     "https://app.agno.com",
